@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rice Leaf Disease Detection</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        #results {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        #loading {
+            display: none;
+            color: #4CAF50;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Rice Leaf Disease Detection</h1>
+    
+    <form id="upload-form">
+        <input type="file" id="image-upload" accept="image/*" required>
+        <button type="submit">Analyze Image</button>
+    </form>
+    
+    <div id="loading">Processing image...</div>
+    
+    <div id="results">
+        <p><strong>Disease:</strong> <span id="disease-name">-</span></p>
+        <p><strong>Details:</strong> <span id="disease-details">-</span></p>
+        <p><strong>Treatment:</strong> <span id="next-steps">-</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
